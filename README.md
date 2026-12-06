@@ -1,28 +1,33 @@
 # Amigo secreto 🎁
 
-Este proyecto es una aplicacion simple para desarrollar un juego de Amigo Secreto. Donde los usuarios pueden ingresar sus nombres y sortear de forma aleatoria, para ver quien le regala a quien. 
+Página web para agregar los nombres de un grupo de amigos y sortear uno al azar. La hice como reto de programación de Alura Latam.
 
-:brain: ¿Como funciona?
+**[Abrir la página](https://marcela612.github.io/juego-secreto/)**
 
-1. Escribe los nombres de los participantes.
-2. Agrégalos uno por uno.
-3. Presiona el botón **"Sortear amigo"** para obtener un resultado aleatorio.
-4. ¡Listo! El sistema te dirá a quién te tocó regalarle.
+![Página principal de Amigo secreto](assets/captura.png)
 
-# 💻 Tecnologías usadas
+## Cómo funciona
 
- - HTML
- - CSS
- - JavaScript
+1. Escribe un nombre y presiona **Añadir**. Repite con cada participante.
+2. Presiona **Sortear amigo** para elegir un nombre al azar.
+3. Presiona **Reiniciar juego** para borrar la lista y empezar de nuevo.
 
-# 🚀 Cómo ver la app
+La página avisa si el nombre está vacío, si ya está en la lista o si intentas sortear sin participantes.
 
-1. Por medio del link de Githud
-2. Disfruta del juego 'Amigo secreto'
+## Tecnologías
 
-# ✨ Autora
+- HTML
+- CSS
+- JavaScript
 
-- Nombre: [Yuri Marcela Cuervo Quintero]
-- GitHub: [Tu enlace a GitHub]
+## Cómo ejecutarlo en tu equipo
 
+Clona el repositorio y abre `index.html` en el navegador:
 
+```bash
+git clone https://github.com/marcela612/juego-secreto.git
+```
+
+## Autoría
+
+Yuri Marcela Cuervo Quintero, [@marcela612](https://github.com/marcela612)
